@@ -474,7 +474,7 @@ The project transforms raw marketing data into an accessible analytical solution
     |-- README.md
     |
     |-- dashboard/
-    |   |-- MarketMindz.pbix
+    |   |-- Marketing Research Project.pbix
     |
     |-- images/
     |   |-- 01-business-problem.png
